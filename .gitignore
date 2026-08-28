@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Log & sementara
+*.log
+*.tmp
+
+# Dependency (jika backend ditambah kemudian)
+node_modules/
+vendor/
+.env
+.env.local
